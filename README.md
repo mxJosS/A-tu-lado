@@ -2,7 +2,7 @@
 
 **Plataforma digital de apoyo a la evaluación de la salud mental.**
 
-![Banner del proyecto](assets/banner.png)
+![Banner del proyecto](assets/Logo/logo-atulado-256.png)
 
 ## Acerca del proyecto
 
@@ -29,8 +29,8 @@ A tu lado ha obtenido reconocimientos en eventos de innovación tecnológica gra
 - Año: Noviembre 2026
 
 <p align="center">
-  <img src="assets/reconocimientos/innovatecnm-01.jpg" width="48%">
-  <img src="assets/reconocimientos/innovatecnm-02.jpg" width="48%">
+  <img src="assets/InnovaTecnM/reconocimiento1.jpeg" width="48%">
+  <img src="assets/InnovaTecnM/reconocimiento2.jpeg" width="48%">
 </p>
 
 ### Innovafest
@@ -40,7 +40,8 @@ A tu lado ha obtenido reconocimientos en eventos de innovación tecnológica gra
 - Año: Octubre 2026
 
 <p align="center">
-  <img src="assets/reconocimientos/innovafest-01.jpg" width="48%">
+  <img src="assets/InnovaFest2026/reconocimiento1.jpeg" width="48%">
+  <img src="assets/InnovaFest2026/reconocimiento2.jpeg" width="48%">
 </p>
 
 ## Características principales
@@ -76,28 +77,11 @@ Los resultados deben ser interpretados por profesionales de la salud mental y no
 
 | Área | Tecnologías |
 | --- | --- |
-| Frontend | [Tecnologías] |
-| Backend | [Tecnologías] |
-| Base de datos | [Tecnologías] |
-| Infraestructura | [Tecnologías] |
+| Frontend | Tailwind CSS |
+| Backend | Laravel |
+| Base de datos | MySQL |
+| Infraestructura | Cloudflare |
 
-## Vista previa
-
-### Pantalla principal
-
-![Pantalla principal](assets/screenshots/inicio.png)
-
-### Instrumentos de evaluación
-
-![Evaluación](assets/screenshots/evaluacion.png)
-
-### Resultados del tamizaje
-
-![Resultados](assets/screenshots/resultados.png)
-
-### Panel de administración
-
-![Panel administrativo](assets/screenshots/dashboard.png)
 
 ## Equipo de desarrollo
 
